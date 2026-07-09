@@ -1,81 +1,124 @@
 {
     "students": [
         {
-            "id": "S101",
+            "id": 101,
             "name": "Alice Henderson",
-            "enrolled_courses": [
-                "Advanced Astrophysics",
-                "Cognitive Psychology",
-                "Data Structures"
-            ],
             "classmates": [
-                "S102",
-                "S104"
+                102,
+                104
+            ],
+            "enrolled_courses": [
+                1001,
+                1002,
+                1003
             ]
         },
         {
-            "id": "S102",
+            "id": 102,
             "name": "Julian Vane",
-            "enrolled_courses": [
-                "Advanced Astrophysics",
-                "Quantum Mechanics",
-                "Linear Algebra"
-            ],
             "classmates": [
-                "S101",
-                "S103"
+                101,
+                103
+            ],
+            "enrolled_courses": [
+                1001,
+                1004,
+                1005
             ]
         },
         {
-            "id": "S103",
+            "id": 103,
             "name": "Marcus Thorne",
-            "enrolled_courses": [
-                "Macroeconomics",
-                "Linear Algebra",
-                "Art History"
-            ],
             "classmates": [
-                "S102",
-                "S105"
+                102,
+                105,
+                101
+            ],
+            "enrolled_courses": [
+                1006,
+                1005,
+                1007
             ]
         },
         {
-            "id": "S104",
+            "id": 104,
             "name": "Elena Rodriguez",
-            "enrolled_courses": [
-                "Data Structures",
-                "Machine Learning",
-                "Ethics in AI"
-            ],
             "classmates": [
-                "S101"
+                101
+            ],
+            "enrolled_courses": [
+                1003,
+                1008,
+                1009
             ]
         },
         {
-            "id": "S105",
+            "id": 105,
             "name": "Siddharth Rao",
-            "enrolled_courses": [
-                "Machine Learning",
-                "Macroeconomics",
-                "Philosophy of Language"
-            ],
             "classmates": [
-                "S104",
-                "S103"
+                104,
+                103
+            ],
+            "enrolled_courses": [
+                1008,
+                1006,
+                1010
             ]
         },
         {
-            "id": "S106",
+            "id": 106,
             "name": "",
-            "enrolled_courses": [
-                "Machine Learning",
-                "Macroeconomics",
-                "Philosophy of Language"
-            ],
             "classmates": [
-                "S104",
-                "S103"
+                104,
+                103
+            ],
+            "enrolled_courses": [
+                1008,
+                1006,
+                1010
             ]
+        }
+    ],
+    "courses": [
+        {
+            "id": 1001,
+            "name": "Advanced Astrophysics"
+        },
+        {
+            "id": 1002,
+            "name": "Cognitive Psychology"
+        },
+        {
+            "id": 1003,
+            "name": "Data Structures"
+        },
+        {
+            "id": 1004,
+            "name": "Quantum Mechanics"
+        },
+        {
+            "id": 1005,
+            "name": "Linear Algebra"
+        },
+        {
+            "id": 1006,
+            "name": "Macroeconomics"
+        },
+        {
+            "id": 1007,
+            "name": "Art History"
+        },
+        {
+            "id": 1008,
+            "name": "Machine Learning"
+        },
+        {
+            "id": 1009,
+            "name": "Ethics in AI"
+        },
+        {
+            "id": 1010,
+            "name": "Philosophy of Language"
         }
     ]
 }
